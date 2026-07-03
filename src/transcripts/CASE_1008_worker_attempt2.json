@@ -1,0 +1,8 @@
+{
+  "caseId": "CASE_1008",
+  "category": "standard",
+  "processingFee": 25.00,
+  "riskScore": 0.1,
+  "summary": "Processed invoice for customer CUST-1008. Rectified processing fee calculation.",
+  "confidence": 0.99
+}

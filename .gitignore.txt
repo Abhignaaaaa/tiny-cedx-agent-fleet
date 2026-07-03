@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+coverage/
+
+.env
+.env.local
+
+*.log
+
+.vscode/
+.idea/
+
+.DS_Store

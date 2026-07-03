@@ -1,0 +1,5 @@
+{
+  "decision": "approved",
+  "reason": "Calculated fee of $25.00 is correct (2.5% of $1000). Previous error resolved.",
+  "reasonCodes": ["VALID"]
+}

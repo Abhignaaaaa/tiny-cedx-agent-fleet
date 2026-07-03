@@ -1,0 +1,8 @@
+{
+  "customer_id": "CUST-1001",
+  "email": "customer1001@example.com",
+  "amount": 250.00,
+  "currency": "USD",
+  "timestamp": "2026-07-02T10:00:00Z",
+  "notes": "Regular monthly subscription"
+}

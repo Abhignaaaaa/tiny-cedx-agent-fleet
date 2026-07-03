@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: pipeline_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password123
+      POSTGRES_DB: automation_pipeline
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d automation_pipeline"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  web:
+    build: .
+    container_name: pipeline_web
+    ports:
+      - "3001:3000"
+    environment:
+      - DATABASE_URL=postgresql://postgres:password123@db:5432/automation_pipeline
+      - PORT=3000
+      - REPLAY_LLM=true
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    volumes:
+      - ./src/out:/usr/src/app/src/out
+      - ./src/audit:/usr/src/app/src/audit
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

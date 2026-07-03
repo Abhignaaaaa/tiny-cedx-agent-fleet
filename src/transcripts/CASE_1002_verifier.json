@@ -1,0 +1,5 @@
+{
+  "decision": "approved",
+  "reason": "Calculated fee of $36.25 matches 2.5% of the transaction amount ($1450). Record is valid.",
+  "reasonCodes": ["VALID"]
+}

@@ -1,0 +1,16 @@
+From: notifications@billing-gateway.com
+To: accounts-receivable@corporation.com
+Subject: Transaction Alert: CUST-1002
+Date: Thu, 02 Jul 2026 09:30:00 GMT
+
+Automated Transfer Notification:
+
+A credit transaction has been processed.
+Details:
+Customer ID: CUST-1002
+Email: biller1002@domain.com
+Amount: 1450.00
+Currency: USD
+Notes: Invoice payment for June 2026
+
+Please verify and reconcile.

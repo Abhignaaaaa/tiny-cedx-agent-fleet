@@ -1,0 +1,8 @@
+{
+  "caseId": "CASE_1003",
+  "category": "high_value",
+  "processingFee": 112.50,
+  "riskScore": 0.1,
+  "summary": "Processed PDF Invoice payment of $4500.00 USD for customer CUST-1003.",
+  "confidence": 0.96
+}

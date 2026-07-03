@@ -1,0 +1,5 @@
+{
+  "decision": "approved",
+  "reason": "Valid transaction and correct fee calculation of 2.5%.",
+  "reasonCodes": ["VALID"]
+}

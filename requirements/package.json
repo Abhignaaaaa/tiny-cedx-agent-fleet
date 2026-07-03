@@ -1,0 +1,21 @@
+{
+  "name": "ai-automation-pipeline-requirements",
+  "version": "1.0.0",
+  "description": "Dependencies list for the AI Agent Automation Pipeline",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "pg": "^8.11.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11",
+    "ts-node": "^10.9.2",
+    "nodemon": "^3.1.3",
+    "concurrently": "^8.2.2"
+  }
+}

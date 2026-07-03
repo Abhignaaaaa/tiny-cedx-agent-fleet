@@ -1,0 +1,5 @@
+{
+  "decision": "changes_requested",
+  "reason": "Calculated fee of $10.00 does not match the required 2.5% fee on transaction amount ($1000). Correct fee should be $25.00.",
+  "reasonCodes": ["FEE_MISCALCULATION"]
+}

@@ -1,0 +1,5 @@
+{
+  "decision": "approved",
+  "reason": "Successfully parsed PDF invoice details. Processing fee calculation is correct ($112.50). Valid client detail matches.",
+  "reasonCodes": ["VALID"]
+}

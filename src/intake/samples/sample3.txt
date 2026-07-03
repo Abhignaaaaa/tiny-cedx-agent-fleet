@@ -1,0 +1,18 @@
+==================================================
+                 OFFICIAL INVOICE
+==================================================
+Invoice Number: INV-99081
+Date: 2026-07-01T08:00:00Z
+Billed To: CUST-1003
+Client Email: client1003@enterprise.com
+
+--------------------------------------------------
+Description                      Qty      Amount
+--------------------------------------------------
+Enterprise License Support       1        $4500.00
+--------------------------------------------------
+Total Due: $4500.00 USD
+Payment Terms: Net 30
+
+Notes: PDF Invoice generated automatically.
+==================================================
